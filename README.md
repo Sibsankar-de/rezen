@@ -68,13 +68,12 @@ Rezen lets you view and control machines across different operating systems (Lin
 
 ## Features
 
-- **Zero-cloud LAN architecture** — direct peer-to-peer communication with no accounts, tracking, or relay servers.
-- **Automatic device discovery** — finds other Rezen hosts on your subnet via the Rezen LAN Protocol (RLP) over UDP broadcast (`45871`).
-- **Low-latency H.264 streaming** — encodes the host screen with PyAV (`libx264`, `zerolatency` tune, High profile) and streams over TCP.
-- **Linux Wayland & X11 + Windows capture** — automatically selects the XDG Desktop Portal / PipeWire backend on Wayland or MSS on X11 and Windows.
-- **Remote keyboard & mouse control** — forwards normalized keyboard and pointer input to the host via `evdev`/`uinput` on Linux and `pynput` across platforms.
-- **Terminal UI & headless CLI** — ships with an interactive [Textual](https://textual.textualize.io/) TUI alongside scriptable headless broadcast and discovery modes.
-- **Rotating file logging** — writes structured diagnostic logs to `logs/rezen.log` without cluttering the terminal UI.
+- **LAN-only** — direct peer-to-peer control with no accounts, cloud, or relay servers.
+- **Auto discovery** — automatically finds other Rezen devices on your local network.
+- **Screen streaming** — streams the host display over TCP using H.264.
+- **Cross-platform** — supports Linux (X11 & Wayland) and Windows.
+- **Remote input** — forwards keyboard and mouse input back to the host.
+- **TUI & headless CLI** — interactive terminal UI plus `--start-broadcast` and `--start-discover` modes.
 
 ---
 

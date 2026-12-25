@@ -251,12 +251,12 @@ async def test_keyboard_capture_press_and_release():
         captured_events.append(event)
 
     await kc.start(mock_enqueue)
-    kc._on_key_press(KeyCode.from_char("x"))
+    kc._on_pynput_press(KeyCode.from_char("x"))
     await asyncio.sleep(0.01)
     assert len(captured_events) == 1
     assert "char:x" in captured_events[0].data
 
-    kc._on_key_release(KeyCode.from_char("x"))
+    kc._on_pynput_release(KeyCode.from_char("x"))
     assert "char:x" not in kc._pressed_keys
 
     await kc.stop()
